@@ -1,8 +1,7 @@
-gif: hole
-name: سعيد
-name dvd: saeed
+gif: eaten
+name: abdullah
+name dvd: abdullah
 date: hijri
 timezone: Africa/Cairo
 shift: 0
 lantern: on
-corner saeeedhany: Make yours | اعمل واحد باسمك
